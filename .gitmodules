@@ -1,0 +1,15 @@
+[submodule "kernel-systems-playground"]
+	path = kernel-systems-playground
+	url = https://github.com/sheharyaar/kernel-systems-playground
+[submodule "byte-sized-programs"]
+	path = byte-sized-programs
+	url = https://github.com/sheharyaar/byte-sized-programs
+[submodule "distributed-systems-playground"]
+	path = distributed-systems-playground
+	url = https://github.com/sheharyaar/distributed-systems-playground
+[submodule "eBPF-playground"]
+	path = eBPF-playground
+	url = https://github.com/sheharyaar/eBPF-playground
+[submodule "linux-networking-playground"]
+	path = linux-networking-playground
+	url = https://github.com/sheharyaar/linux-networking-playground/
